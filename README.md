@@ -19,7 +19,7 @@
 
 <p align="center">
   I'm really into engineering stuff, at work and in my personal life,<br/>
-  because, as we know, <i>ahimè</i>, that ideal solutions rarely exist.
+  because, as we know, <i>ahimè</i>, ideal solutions rarely exist.
 </p>
 
 ---
