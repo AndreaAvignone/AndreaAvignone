@@ -18,8 +18,8 @@
 <h2 align="center"><i>"I love problems, because I love building solutions."</i></h2>
 
 <p align="center">
-  I'm really into engineering stuff, at work and in my personal life,<br/>
-  because, as we know, <i>ahimè</i>, ideal solutions rarely exist.
+  I'm really into engineering stuff, at work and in my personal life<br/>
+  because, <i>ahimè</i>, ideal solutions rarely exist.
 </p>
 
 ---
