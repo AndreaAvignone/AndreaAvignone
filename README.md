@@ -19,7 +19,7 @@
 
 <p align="center">
   I'm really into engineering stuff, at work and in my personal life,<br/>
-  because we know, <i>ahimè</i>, that ideal solutions rarely exist.
+  because, as we know, <i>ahimè</i>, that ideal solutions rarely exist.
 </p>
 
 ---
@@ -34,13 +34,15 @@ andrea@localhost:~$ cat passions.txt
 ICT · Telecommunications · Smart Cities · IoT
 Clean and effective architectures, in code and in systems
 
-andrea@localhost:~$ cat people.txt
-I like planning, talking and working with people.
+andrea@localhost:~$ cat how_i_do.txt
+I enjoy designing solutions, shaping architectures and bringing them into practice.
+I value thoughtful planning, project coordination and open communication.
 I love studying, and even more teaching what I know.
+Creativity is always the key!
 
 andrea@localhost:~$ tail -f ~/learning.log
-[now]  Cybersecurity    
-[now]  Agentic AI       
+[now] Cybersecurity  designing systems with security in mind
+[now] Agentic AI     Agents · MCP · RAG
 ```
 
 
@@ -53,8 +55,6 @@ andrea@localhost:~$ tail -f ~/learning.log
   <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
   <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-  <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white" alt="spaCy"/>
-  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark"/>
 </p>
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
