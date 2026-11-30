@@ -82,6 +82,12 @@ andrea@localhost:~$ tail -f ~/learning.log
   <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT"/>
 </p>
 
+### Areas of work
+
+- 🏙️ **Urban mobility** — Spatio-temporal data analysis, autonomous vehicles, and pedestrian safety.
+- 🏁 **Motorsport** — Building complex data analysis systems in collaboration with **2WheelsPoliTo**.
+- 📡 **IoT** — Designing connected systems that bring together devices, data, and applications.
+
 ### ./contact.sh 📫
 
 ```console
