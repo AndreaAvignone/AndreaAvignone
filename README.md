@@ -1,48 +1,106 @@
-### Who is Andrea Avignone? 🧑🏻‍💻️
-I love problems, because I love building solutions.
+<h1 align="center">Dr. Andrea Avignone</h1>
 
-- 🔭 I’m currently working on Urban Data Science and Smart City related projects
-- 🌡 Passionate about IoT, telecommunications, development and Machine Learning
-- 🌱 I pursue clean and effective architectures
+<p align="center">
+  <img src="https://img.shields.io/badge/Machine%20Learning%20Engineer-0d1117?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" alt="ML Engineer"/>
+  <img src="https://img.shields.io/badge/PhD-Politecnico%20di%20Torino-0d1117?style=for-the-badge&logo=googlescholar&logoColor=4285F4" alt="PhD"/>
+  <img src="https://img.shields.io/badge/Based%20in-Turin%2C%20Italy-0d1117?style=for-the-badge&logo=googlemaps&logoColor=34A853" alt="Turin"/>
+</p>
 
-<!--
-**AndreaAvignone/AndreaAvignone** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on 
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-
-## 🌐 Socials
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/andrea-avignone) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/19365979) 
-
-# 💻 Tech Stack
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=flat&logo=Raspberry-Pi) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E)  ![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=flat&logo=vuedotjs&logoColor=%234FC08D) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=flat&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=flat&logo=mysql&logoColor=white)  ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat&logo=notion&logoColor=white)
-
-<!--
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=AndreaAvignone&theme=dracula&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=AndreaAvignone&theme=dracula&hide_border=false)<br/>
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AndreaAvignone&hide_progress=true)
-
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AndreaAvignone&theme=dracula&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
--->
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=AndreaAvignone&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p align="center">
+  <a href="https://linkedin.com/in/andrea-avignone"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://scholar.google.it/citations?user=RV7MlDIAAAAJ"><img src="https://img.shields.io/badge/Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Scholar"/></a>
+  <a href="https://stackoverflow.com/users/19365979"><img src="https://img.shields.io/badge/Stack%20Overflow-FE7A16?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/></a>
+  <a href="mailto:andrea.avignone@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=AndreaAvignone&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<h2 align="center"><i>"I love problems, because I love building solutions."</i></h2>
+
+<p align="center">
+  I'm really into engineering stuff, at work and in my personal life,<br/>
+  because we know, <i>ahimè</i>, that ideal solutions rarely exist.
+</p>
+
+---
+
+### whoami 🧑🏻‍💻️
+
+```console
+andrea@localhost:~$ whoami
+Andrea Avignone, Machine Learning Engineer
+
+andrea@localhost:~$ cat passions.txt
+ICT · Telecommunications · Smart Cities · IoT
+Clean and effective architectures, in code and in systems
+
+andrea@localhost:~$ cat people.txt
+I like planning, talking and working with people.
+I love studying, and even more teaching what I know.
+
+andrea@localhost:~$ tail -f ~/learning.log
+[now]  Cybersecurity    
+[now]  Agentic AI       
+```
+
+
+### 🛠️ Stack
+
+<p>
+  <img src="https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" alt="Python"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white" alt="spaCy"/>
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/mysql-%2300f.svg?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/InfluxDB-22ADF6?style=flat-square&logo=influxdb&logoColor=white" alt="InfluxDB"/>
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana"/>
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
+  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django"/>
+  <img src="https://img.shields.io/badge/vuejs-%2335495e.svg?style=flat-square&logo=vuedotjs&logoColor=%234FC08D" alt="Vue.js"/>
+  <img src="https://img.shields.io/badge/nginx-%23009639.svg?style=flat-square&logo=nginx&logoColor=white" alt="Nginx"/>
+  <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/-RaspberryPi-C51A4A?style=flat-square&logo=Raspberry-Pi" alt="Raspberry Pi"/>
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32"/>
+  <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"/>
+  <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT"/>
+</p>
+
+### ./contact.sh 📫
+
+```console
+andrea@localhost:~$ ./contact.sh
+Open to opportunities in ML, data science and data/systems engineering.
+andrea@localhost:~$ █
+```
+
+<p align="center">
+  <a href="https://linkedin.com/in/andrea-avignone">LinkedIn</a> ·
+  <a href="mailto:andrea.avignone@gmail.com">andrea.avignone@gmail.com</a>
+</p>
 
 <!--
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=AndreaAvignone&theme=dracula)](https://git.io/streak-stats)
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=AndreaAvignone&show_icons=true&theme=dracula)
+### 🏠 Side projects   (to enable when the repos are ready)
+
+| | Side project | What it is |
+|---|---|---|
+| 🌡️ | [home-iot-esp32](link) | ESP32-based IoT system running at home |
+| 🖥️ | [homeserver-pi](link) | Self-hosted home server on Raspberry Pi |
+| ⚽ | [team-manager](link) | Management system for my five-a-side team |
+-->
